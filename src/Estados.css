@@ -1,0 +1,20 @@
+button{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #7A1C1C;
+    color: white;
+    padding: 15px;
+    border-radius:50px;
+    border-style: outset;
+    border-color: brown;
+}
+button:hover{
+    background-color: white;
+    color: #7A1C1C;
+    padding: 15px;
+    border-radius:50px;
+    border-style: outset;
+    border-color: brown;
+}
+img{
+    width: 200px;
+}

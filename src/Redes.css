@@ -1,0 +1,27 @@
+.redes {
+    background-color: #1B4332;
+    padding: 14px;
+    border-radius: 12px;
+    text-align: center;
+    p{
+        margin: 0 0 10px;
+        color: #FDE68A;
+        font-weight: bold;
+    }
+}
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    a{
+        background-color: #7A1C1C;
+        color: #FFFDF9;
+        padding: 6px 12px;
+        border-radius: 15px;
+        text-decoration: none;
+    }
+    .a:hover {
+        background-color: #D4AF37;
+        color: #14281D;
+    }
+}
